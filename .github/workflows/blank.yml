@@ -1,0 +1,17 @@
+pe-quick-coach-ai/
+│
+├── public/                  # Static assets (favicon, index.html)
+│   └── index.html
+│
+├── src/
+│   ├── App.jsx               # Main entry, imports PEQuickCoachAI
+│   ├── PEQuickCoachAI.jsx    # The component we built together
+│   └── index.js              # React root
+│
+├── netlify/
+│   └── functions/
+│       └── generate-workout.js   # The serverless function with your OpenAI API call
+│
+├── package.json
+├── netlify.toml               # Netlify build + SPA settings
+└── README.md
